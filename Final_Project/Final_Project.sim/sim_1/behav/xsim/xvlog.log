@@ -14,7 +14,8 @@ INFO: [VRFC 10-2263] Analyzing Verilog file "/home/users/ajstumpf/Final_Project_
 INFO: [VRFC 10-311] analyzing module mcu
 INFO: [VRFC 10-2263] Analyzing Verilog file "/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/music_player.v" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module music_player
-INFO: [VRFC 10-2458] undeclared symbol sample_ready, assumed default net type wire [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/music_player.v:232]
+INFO: [VRFC 10-2458] undeclared symbol sample_ready, assumed default net type wire [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/music_player.v:238]
+INFO: [VRFC 10-2458] undeclared symbol samples_ready, assumed default net type wire [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/music_player.v:278]
 INFO: [VRFC 10-2263] Analyzing Verilog file "/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/note_player.v" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module note_player
 INFO: [VRFC 10-2263] Analyzing Verilog file "/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/new/player_arbiter.v" into library xil_defaultlib

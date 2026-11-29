@@ -224,14 +224,20 @@ module music_player(
 //  
  
     wire [15:0] note_sample;
-    wire [2:0] samples_ready = {note_sample_ready_3, note_sample_ready_2, note_sample_ready_1};
+    
+    // Active waves simply indicates which player is producing a wave
+    wire [2:0] active_waves = {
+        ~player_3_free,
+        ~player_2_free,
+        ~player_1_free
+    };
     
     combine_waves wave_adder(
         .clk(clk),
         .reset(reset),
         .new_sample(|sample_ready),
         .note_done(note_done),
-        .available_waves(samples_ready), 
+        .available_waves(active_waves), 
         .wave_1(note_sample_1), 
         .wave_2(note_sample_2), 
         .wave_3(note_sample_3), 

@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7z020clg400-1" LaunchTime="1794268758">
-  <File Type="PA-TCL" Name="lab5_top.tcl"/>
+<GenRun Id="synth_1" LaunchPart="xc7z020clg400-1" LaunchTime="1795986601">
+  <File Type="VDS-TIMING-PB" Name="lab5_top_timing_summary_synth.pb"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="lab5_top_timing_summary_synth.rpt"/>
   <File Type="RDS-DCP" Name="lab5_top.dcp"/>
-  <File Type="REPORTS-TCL" Name="lab5_top_reports.tcl"/>
-  <File Type="RDS-RDS" Name="lab5_top.vds"/>
   <File Type="RDS-UTIL-PB" Name="lab5_top_utilization_synth.pb"/>
   <File Type="RDS-UTIL" Name="lab5_top_utilization_synth.rpt"/>
+  <File Type="RDS-PROPCONSTRS" Name="lab5_top_drc_synth.rpt"/>
+  <File Type="RDS-RDS" Name="lab5_top.vds"/>
+  <File Type="REPORTS-TCL" Name="lab5_top_reports.tcl"/>
+  <File Type="PA-TCL" Name="lab5_top.tcl"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/imports/design/adau1761_codec.v">
@@ -48,6 +51,13 @@
       <FileInfo>
         <Attr Name="ImportPath" Val="$PPRDIR/../../lab5/src/design/codec_conditioner.v"/>
         <Attr Name="ImportTime" Val="1793748487"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/combine_waves.v">
+      <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>
@@ -111,6 +121,13 @@
       <FileInfo>
         <Attr Name="ImportPath" Val="$PPRDIR/../../lab5/src/design/one_pulse.v"/>
         <Attr Name="ImportTime" Val="1793748487"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/player_arbiter.v">
+      <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>
@@ -329,6 +346,6 @@
     <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2019"/>
     <Step Id="synth_design"/>
   </Strategy>
-  <BlockFileSet Type="BlockSrcs" Name="hdmi_tx_0"/>
   <BlockFileSet Type="BlockSrcs" Name="clk_wiz_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="hdmi_tx_0"/>
 </GenRun>

@@ -2,55 +2,814 @@
 # Vivado v2019.2 (64-bit)
 # SW Build 2708876 on Wed Nov  6 21:39:14 MST 2019
 # IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
-# Start of session at: Tue Nov 24 12:39:13 2026
-# Process ID: 1851357
+# Start of session at: Sun Nov 29 13:11:28 2026
+# Process ID: 4034010
 # Current directory: /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/impl_1
 # Command line: vivado -log lab5_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source lab5_top.tcl -notrace
 # Log file: /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/impl_1/lab5_top.vdi
 # Journal file: /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/impl_1/vivado.jou
 #-----------------------------------------------------------
 source lab5_top.tcl -notrace
-Command: open_checkpoint lab5_top_routed.dcp
-
-Starting open_checkpoint Task
-
-Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.11 . Memory (MB): peak = 1463.309 ; gain = 0.000 ; free physical = 45005 ; free virtual = 169018
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/users/ajstumpf/lab5/hdmi_tx_ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/cad/xilinx/vivado/2019.2/Vivado/2019.2/data/ip'.
+Command: link_design -top lab5_top -part xc7z020clg400-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
 INFO: [Device 21-403] Loading part xc7z020clg400-1
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 1780.918 ; gain = 0.000 ; free physical = 44695 ; free virtual = 168710
-INFO: [Netlist 29-17] Analyzing 41 Unisim elements for replacement
+INFO: [Project 1-454] Reading design checkpoint '/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.dcp' for cell 'U2'
+INFO: [Project 1-454] Reading design checkpoint '/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/hdmi_tx_0/hdmi_tx_0.dcp' for cell 'U3'
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 1805.793 ; gain = 0.000 ; free physical = 44397 ; free virtual = 154600
+INFO: [Netlist 29-17] Analyzing 83 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-479] Netlist was created with Vivado 2019.2
 INFO: [Project 1-570] Preparing netlist for logic optimization
-INFO: [Timing 38-478] Restoring timing data from binary archive.
-INFO: [Timing 38-479] Binary timing data restore complete.
-INFO: [Project 1-856] Restoring constraints from binary archive.
-INFO: [Project 1-853] Binary constraint restore complete.
-Reading XDEF placement.
-Reading placer database...
-Reading XDEF routing.
-Read XDEF File: Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.25 . Memory (MB): peak = 2416.227 ; gain = 5.938 ; free physical = 44244 ; free virtual = 168258
-Restored from archive | CPU: 0.260000 secs | Memory: 2.279976 MB |
-Finished XDEF File Restore: Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.26 . Memory (MB): peak = 2416.227 ; gain = 5.938 ; free physical = 44244 ; free virtual = 168258
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2416.227 ; gain = 0.000 ; free physical = 44240 ; free virtual = 168255
+Parsing XDC File [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'U2/inst'
+Finished Parsing XDC File [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc] for cell 'U2/inst'
+Parsing XDC File [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'U2/inst'
+INFO: [Timing 38-35] Done setting XDC timing constraints. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc:57]
+INFO: [Timing 38-2] Deriving generated clocks [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc:57]
+get_clocks: Time (s): cpu = 00:00:07 ; elapsed = 00:00:11 . Memory (MB): peak = 2486.273 ; gain = 535.828 ; free physical = 43842 ; free virtual = 154046
+Finished Parsing XDC File [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc] for cell 'U2/inst'
+Parsing XDC File [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc]
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/codec_clock_gen' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/pipeline_ff_l' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[48]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[49]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[50]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[51]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[52]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[53]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[54]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[55]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[56]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[57]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[58]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[59]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[60]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[61]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[62]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/sr_out[63]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/codec_clock_gen/GND' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/codec_clock_gen/VCC' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/codec_clock_gen/clkf_buf' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/codec_clock_gen/clkout1_buf' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/GND' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2s_data_interface' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/i_ADAU1761_interface' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/i_i2s_sda_obuf' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/GND' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/VCC' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/bitcount[7]_i_4' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/bitcount[7]_i_9' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[0]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[10]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[11]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[12]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[13]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[14]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[15]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[15]_i_3' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[1]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[2]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[3]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[4]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[5]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[6]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[7]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[8]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/delay[9]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_bits_left[3]_i_5' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[1]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[2]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[2]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[2]_i_3' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[3]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[3]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[4]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[4]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[4]_i_3' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[5]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[6]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[6]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[7]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/i2c_data[8]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/pcnext[9]_i_10' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/pcnext[9]_i_4' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/pcnext[9]_i_9' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/skip_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/skip_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/skip_i_3' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/skip_i_4' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/skip_i_5' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/skip_i_6' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/skip_i_7' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/skip_i_8' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/skip_i_9' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/state[0]_i_3' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/state[0]_i_5' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/state[0]_i_6' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/state[1]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/state[2]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/state[2]_i_3' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/state[3]_i_5' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/GND' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/VCC' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/ack_flag_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[0]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[1]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[1]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[2]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[2]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[3]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[3]_i_2' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[3]_i_3' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[4]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[5]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+WARNING: [Constraints 18-402] set_false_path: 'adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[6]_i_1' is not a valid startpoint. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Resolution: A valid start point is a main or generated clock pin or port, a clock pin of a sequential cell, or a primary input or inout port. Please validate that all the objects returned by your query belong to this list.
+INFO: [Common 17-14] Message 'Constraints 18-402' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings. [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc:294]
+Finished Parsing XDC File [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2489.242 ; gain = 0.000 ; free physical = 43842 ; free virtual = 154046
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 1 instances were transformed.
   IOBUF => IOBUF (IBUF, OBUFT): 1 instance 
 
-INFO: [Project 1-604] Checkpoint was created with Vivado v2019.2 (64-bit) build 2708876
-open_checkpoint: Time (s): cpu = 00:00:14 ; elapsed = 00:00:32 . Memory (MB): peak = 2416.227 ; gain = 952.918 ; free physical = 44240 ; free virtual = 168255
+15 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:31 . Memory (MB): peak = 2489.242 ; gain = 953.945 ; free physical = 43842 ; free virtual = 154046
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2553.273 ; gain = 64.031 ; free physical = 43862 ; free virtual = 154065
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-2] Deriving generated clocks
+Ending Cache Timing Information Task | Checksum: 1f525a6a3
+
+Time (s): cpu = 00:00:00.22 ; elapsed = 00:00:00.09 . Memory (MB): peak = 2553.273 ; gain = 0.000 ; free physical = 43862 ; free virtual = 154065
+
+Starting Logic Optimization Task
+
+Phase 1 Retarget
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 1 Retarget | Checksum: 1af9f7524
+
+Time (s): cpu = 00:00:00.20 ; elapsed = 00:00:00.10 . Memory (MB): peak = 2677.164 ; gain = 0.000 ; free physical = 43782 ; free virtual = 153986
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 1 cells
+INFO: [Opt 31-1021] In phase Retarget, 20 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 2 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 2 Constant propagation | Checksum: 1c1e4eec2
+
+Time (s): cpu = 00:00:00.21 ; elapsed = 00:00:00.12 . Memory (MB): peak = 2677.164 ; gain = 0.000 ; free physical = 43778 ; free virtual = 153982
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 0 cells
+
+Phase 3 Sweep
+Phase 3 Sweep | Checksum: 1e5e65311
+
+Time (s): cpu = 00:00:00.25 ; elapsed = 00:00:00.15 . Memory (MB): peak = 2677.164 ; gain = 0.000 ; free physical = 43777 ; free virtual = 153981
+INFO: [Opt 31-389] Phase Sweep created 10 cells and removed 0 cells
+INFO: [Opt 31-1021] In phase Sweep, 2 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 BUFG optimization
+INFO: [Opt 31-1112] Starts optimizing BUFG(s) with a common MMCM/DPLL/XPLL driver.
+INFO: [Opt 31-1112] Starts optimizing BUFG(s) with a common driver.
+INFO: [Opt 31-1092] Phase BUFG optimization transformed 0 BUFG(s) to MBUFG(s).
+Phase 4 BUFG optimization | Checksum: 1e5e65311
+
+Time (s): cpu = 00:00:00.27 ; elapsed = 00:00:00.18 . Memory (MB): peak = 2677.164 ; gain = 0.000 ; free physical = 43761 ; free virtual = 153965
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 5 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 5 Shift Register Optimization | Checksum: 1e5e65311
+
+Time (s): cpu = 00:00:00.29 ; elapsed = 00:00:00.19 . Memory (MB): peak = 2677.164 ; gain = 0.000 ; free physical = 43761 ; free virtual = 153965
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 6 Post Processing Netlist
+Phase 6 Post Processing Netlist | Checksum: 1e5e65311
+
+Time (s): cpu = 00:00:00.30 ; elapsed = 00:00:00.20 . Memory (MB): peak = 2677.164 ; gain = 0.000 ; free physical = 43761 ; free virtual = 153965
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |               1  |                                             20  |
+|  Constant propagation         |               0  |               0  |                                              0  |
+|  Sweep                        |              10  |               0  |                                              2  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2677.164 ; gain = 0.000 ; free physical = 43761 ; free virtual = 153965
+Ending Logic Optimization Task | Checksum: 206c86e17
+
+Time (s): cpu = 00:00:00.44 ; elapsed = 00:00:00.25 . Memory (MB): peak = 2677.164 ; gain = 0.000 ; free physical = 43761 ; free virtual = 153965
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=3.611 | TNS=0.000 |
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 7 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 0 newly gated: 1 Total Ports: 14
+Number of Flops added for Enable Generation: 1
+
+Ending PowerOpt Patch Enables Task | Checksum: 1ab9ec148
+
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3028.887 ; gain = 0.000 ; free physical = 43712 ; free virtual = 153916
+Ending Power Optimization Task | Checksum: 1ab9ec148
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3028.887 ; gain = 351.723 ; free physical = 43717 ; free virtual = 153921
+
+Starting Final Cleanup Task
+
+Starting Logic Optimization Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Opt 31-1112] Starts optimizing BUFG(s) with a common MMCM/DPLL/XPLL driver.
+INFO: [Opt 31-1112] Starts optimizing BUFG(s) with a common driver.
+INFO: [Opt 31-1092] Phase BUFG optimization transformed 0 BUFG(s) to MBUFG(s).
+Ending Logic Optimization Task | Checksum: 1426ba65f
+
+Time (s): cpu = 00:00:00.32 ; elapsed = 00:00:00.15 . Memory (MB): peak = 3028.887 ; gain = 0.000 ; free physical = 43651 ; free virtual = 153855
+Ending Final Cleanup Task | Checksum: 1426ba65f
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3028.887 ; gain = 0.000 ; free physical = 43651 ; free virtual = 153855
+
+Starting Netlist Obfuscation Task
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3028.887 ; gain = 0.000 ; free physical = 43651 ; free virtual = 153855
+Ending Netlist Obfuscation Task | Checksum: 1426ba65f
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3028.887 ; gain = 0.000 ; free physical = 43651 ; free virtual = 153855
+INFO: [Common 17-83] Releasing license: Implementation
+48 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 3028.887 ; gain = 539.645 ; free physical = 43651 ; free virtual = 153855
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3028.887 ; gain = 0.000 ; free physical = 43651 ; free virtual = 153855
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.03 . Memory (MB): peak = 3028.887 ; gain = 0.000 ; free physical = 43653 ; free virtual = 153858
+INFO: [Common 17-1381] The checkpoint '/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/impl_1/lab5_top_opt.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_drc -file lab5_top_drc_opted.rpt -pb lab5_top_drc_opted.pb -rpx lab5_top_drc_opted.rpx
+Command: report_drc -file lab5_top_drc_opted.rpt -pb lab5_top_drc_opted.pb -rpx lab5_top_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Coretcl 2-168] The results of DRC are in file /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/impl_1/lab5_top_drc_opted.rpt.
+report_drc completed successfully
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+Starting Placer Task
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 8 CPUs
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43708 ; free virtual = 153914
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 130348d59
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43708 ; free virtual = 153914
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43708 ; free virtual = 153914
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 10026dc68
+
+Time (s): cpu = 00:00:00.70 ; elapsed = 00:00:00.33 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43650 ; free virtual = 153856
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 1a1e7bcde
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.59 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43631 ; free virtual = 153838
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 1a1e7bcde
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.59 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43631 ; free virtual = 153838
+Phase 1 Placer Initialization | Checksum: 1a1e7bcde
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.60 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43638 ; free virtual = 153845
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+Phase 2.1 Floorplanning | Checksum: 162b43111
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.75 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43626 ; free virtual = 153833
+
+Phase 2.2 Global Placement Core
+
+Phase 2.2.1 Physical Synthesis In Placer
+INFO: [Physopt 32-1018] Found 49 candidate LUT instances to create LUTNM shape
+INFO: [Physopt 32-775] End 1 Pass. Optimized 1 net or cell. Created 0 new cell, deleted 1 existing cell and moved 0 existing cell
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-670] No setup violation found.  DSP Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  Shift Register to Pipeline Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  Shift Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  BRAM Register Optimization was not performed.
+INFO: [Physopt 32-949] No candidate nets found for HD net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43508 ; free virtual = 153715
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |            0  |              1  |                     1  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |            0  |              1  |                     1  |           0  |           3  |  00:00:00  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.2.1 Physical Synthesis In Placer | Checksum: 14812fd7a
+
+Time (s): cpu = 00:00:16 ; elapsed = 00:00:04 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43512 ; free virtual = 153719
+Phase 2.2 Global Placement Core | Checksum: 1953680ae
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:04 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43516 ; free virtual = 153723
+Phase 2 Global Placement | Checksum: 1953680ae
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:04 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43516 ; free virtual = 153723
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 157ef363f
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:04 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43516 ; free virtual = 153722
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 1bc13c2cf
+
+Time (s): cpu = 00:00:18 ; elapsed = 00:00:04 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43516 ; free virtual = 153722
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: f4de86a0
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:04 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43516 ; free virtual = 153722
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: 14de88028
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:04 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43516 ; free virtual = 153722
+
+Phase 3.5 Small Shape Detail Placement
+Phase 3.5 Small Shape Detail Placement | Checksum: 216b1281c
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:04 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43514 ; free virtual = 153721
+
+Phase 3.6 Re-assign LUT pins
+Phase 3.6 Re-assign LUT pins | Checksum: 19ba897af
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:04 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43514 ; free virtual = 153721
+
+Phase 3.7 Pipeline Register Optimization
+Phase 3.7 Pipeline Register Optimization | Checksum: 15e5fda4b
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:04 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43514 ; free virtual = 153721
+Phase 3 Detail Placement | Checksum: 15e5fda4b
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:04 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43514 ; free virtual = 153721
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 1f0e93839
+
+Phase 4.1.1.1 BUFG Insertion
+INFO: [Place 46-56] BUFG insertion identified 0 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to Illegal Netlist: 0.
+Phase 4.1.1.1 BUFG Insertion | Checksum: 1f0e93839
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:05 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43527 ; free virtual = 153734
+INFO: [Place 30-746] Post Placement Timing Summary WNS=2.526. For the most accurate timing information please run report_timing.
+Phase 4.1.1 Post Placement Optimization | Checksum: 1b7dd70be
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:05 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43527 ; free virtual = 153734
+Phase 4.1 Post Commit Optimization | Checksum: 1b7dd70be
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:05 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43527 ; free virtual = 153734
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 1b7dd70be
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:05 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43527 ; free virtual = 153734
+
+Phase 4.3 Placer Reporting
+Phase 4.3 Placer Reporting | Checksum: 1b7dd70be
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:05 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43528 ; free virtual = 153735
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43528 ; free virtual = 153735
+Phase 4.4 Final Placement Cleanup | Checksum: 19ff2dee3
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:05 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43528 ; free virtual = 153735
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 19ff2dee3
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:05 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43528 ; free virtual = 153735
+Ending Placer Task | Checksum: 1344b1c6f
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:05 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43528 ; free virtual = 153735
+INFO: [Common 17-83] Releasing license: Implementation
+78 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:00:22 ; elapsed = 00:00:07 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43535 ; free virtual = 153742
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43535 ; free virtual = 153742
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:00.39 ; elapsed = 00:00:00.12 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43539 ; free virtual = 153750
+INFO: [Common 17-1381] The checkpoint '/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/impl_1/lab5_top_placed.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_io -file lab5_top_io_placed.rpt
+report_io: Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.24 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43536 ; free virtual = 153747
+INFO: [runtcl-4] Executing : report_utilization -file lab5_top_utilization_placed.rpt -pb lab5_top_utilization_placed.pb
+INFO: [runtcl-4] Executing : report_control_sets -verbose -file lab5_top_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.17 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43546 ; free virtual = 153758
+Command: phys_opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Vivado_Tcl 4-383] Design worst setup slack (WNS) is greater than or equal to 0.250 ns. Skipping all physical synthesis optimizations.
+INFO: [Vivado_Tcl 4-232] No setup violation found. The netlist was not modified.
+INFO: [Common 17-83] Releasing license: Implementation
+87 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43514 ; free virtual = 153726
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:00.38 ; elapsed = 00:00:00.11 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43512 ; free virtual = 153727
+INFO: [Common 17-1381] The checkpoint '/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/impl_1/lab5_top_physopt.dcp' has been generated.
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command route_design
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 8 CPUs
+Checksum: PlaceDB: 6505d1ca ConstDB: 0 ShapeSum: cf454aa5 RouteDB: 0
+
+Phase 1 Build RT Design
+Phase 1 Build RT Design | Checksum: c5df628a
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:14 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43474 ; free virtual = 153690
+Post Restoration Checksum: NetGraph: 400e769 NumContArr: c1de7b21 Constraints: 0 Timing: 0
+
+Phase 2 Router Initialization
+
+Phase 2.1 Create Timer
+Phase 2.1 Create Timer | Checksum: c5df628a
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:14 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43480 ; free virtual = 153696
+
+Phase 2.2 Fix Topology Constraints
+Phase 2.2 Fix Topology Constraints | Checksum: c5df628a
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:15 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43448 ; free virtual = 153664
+
+Phase 2.3 Pre Route Cleanup
+Phase 2.3 Pre Route Cleanup | Checksum: c5df628a
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:15 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43448 ; free virtual = 153664
+ Number of Nodes with overlaps = 0
+
+Phase 2.4 Update Timing
+Phase 2.4 Update Timing | Checksum: 1ead1e9e5
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:16 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43399 ; free virtual = 153615
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=2.534  | TNS=0.000  | WHS=-0.521 | THS=-38.655|
+
+Phase 2 Router Initialization | Checksum: 2170af720
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:16 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43399 ; free virtual = 153615
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0.00212281 %
+  Global Horizontal Routing Utilization  = 0.0025355 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 1500
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 1488
+  Number of Partially Routed Nets     = 12
+  Number of Node Overlaps             = 36
+
+
+Phase 3 Initial Routing
+Phase 3 Initial Routing | Checksum: b347413c
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:16 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43404 ; free virtual = 153621
+
+Phase 4 Rip-up And Reroute
+
+Phase 4.1 Global Iteration 0
+ Number of Nodes with overlaps = 178
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 1
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=2.593  | TNS=0.000  | WHS=N/A    | THS=N/A    |
+
+Phase 4.1 Global Iteration 0 | Checksum: f8b0f3dd
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+Phase 4 Rip-up And Reroute | Checksum: f8b0f3dd
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+
+Phase 5 Delay and Skew Optimization
+
+Phase 5.1 Delay CleanUp
+Phase 5.1 Delay CleanUp | Checksum: f8b0f3dd
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+
+Phase 5.2 Clock Skew Optimization
+Phase 5.2 Clock Skew Optimization | Checksum: f8b0f3dd
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+Phase 5 Delay and Skew Optimization | Checksum: f8b0f3dd
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+
+Phase 6 Post Hold Fix
+
+Phase 6.1 Hold Fix Iter
+
+Phase 6.1.1 Update Timing
+Phase 6.1.1 Update Timing | Checksum: 107b1a6c4
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=2.593  | TNS=0.000  | WHS=0.081  | THS=0.000  |
+
+Phase 6.1 Hold Fix Iter | Checksum: 107b1a6c4
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+Phase 6 Post Hold Fix | Checksum: 107b1a6c4
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+
+Phase 7 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0.181785 %
+  Global Horizontal Routing Utilization  = 0.205713 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 7 Route finalize | Checksum: 1b7e3482b
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:17 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+
+Phase 8 Verifying routed nets
+
+ Verification completed successfully
+Phase 8 Verifying routed nets | Checksum: 1b7e3482b
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:17 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+
+Phase 9 Depositing Routes
+Phase 9 Depositing Routes | Checksum: 17a2a4f78
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:17 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+
+Phase 10 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=2.593  | TNS=0.000  | WHS=0.081  | THS=0.000  |
+
+INFO: [Route 35-327] The final timing numbers are based on the router estimated timing analysis. For a complete and accurate timing signoff, please run report_timing_summary.
+Phase 10 Post Router Timing | Checksum: 17a2a4f78
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:17 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43412 ; free virtual = 153629
+INFO: [Route 35-16] Router Completed Successfully
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:17 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43445 ; free virtual = 153662
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Implementation
+101 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:19 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43448 ; free virtual = 153664
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43448 ; free virtual = 153664
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:00.43 ; elapsed = 00:00:00.14 . Memory (MB): peak = 3045.031 ; gain = 0.000 ; free physical = 43443 ; free virtual = 153664
+INFO: [Common 17-1381] The checkpoint '/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/impl_1/lab5_top_routed.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_drc -file lab5_top_drc_routed.rpt -pb lab5_top_drc_routed.pb -rpx lab5_top_drc_routed.rpx
+Command: report_drc -file lab5_top_drc_routed.rpt -pb lab5_top_drc_routed.pb -rpx lab5_top_drc_routed.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Coretcl 2-168] The results of DRC are in file /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/impl_1/lab5_top_drc_routed.rpt.
+report_drc completed successfully
+INFO: [runtcl-4] Executing : report_methodology -file lab5_top_methodology_drc_routed.rpt -pb lab5_top_methodology_drc_routed.pb -rpx lab5_top_methodology_drc_routed.rpx
+Command: report_methodology -file lab5_top_methodology_drc_routed.rpt -pb lab5_top_methodology_drc_routed.pb -rpx lab5_top_methodology_drc_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 8 threads
+INFO: [Coretcl 2-1520] The results of Report Methodology are in file /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/impl_1/lab5_top_methodology_drc_routed.rpt.
+report_methodology completed successfully
+INFO: [runtcl-4] Executing : report_power -file lab5_top_power_routed.rpt -pb lab5_top_power_summary_routed.pb -rpx lab5_top_power_routed.rpx
+Command: report_power -file lab5_top_power_routed.rpt -pb lab5_top_power_summary_routed.pb -rpx lab5_top_power_routed.rpx
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+113 Infos, 100 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+INFO: [runtcl-4] Executing : report_route_status -file lab5_top_route_status.rpt -pb lab5_top_route_status.pb
+INFO: [runtcl-4] Executing : report_timing_summary -max_paths 10 -file lab5_top_timing_summary_routed.rpt -pb lab5_top_timing_summary_routed.pb -rpx lab5_top_timing_summary_routed.rpx -warn_on_violation 
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+INFO: [runtcl-4] Executing : report_incremental_reuse -file lab5_top_incremental_reuse_routed.rpt
+INFO: [Vivado_Tcl 4-1062] Incremental flow is disabled. No incremental reuse Info to report.
+INFO: [runtcl-4] Executing : report_clock_utilization -file lab5_top_clock_utilization_routed.rpt
+INFO: [runtcl-4] Executing : report_bus_skew -warn_on_violation -file lab5_top_bus_skew_routed.rpt -pb lab5_top_bus_skew_routed.pb -rpx lab5_top_bus_skew_routed.rpx
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
 Command: write_bitstream -force lab5_top.bit
 Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
 INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
 Running DRC as a precondition to command write_bitstream
-INFO: [IP_Flow 19-234] Refreshing IP repositories
-INFO: [IP_Flow 19-1704] No user IP repositories specified
-INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/cad/xilinx/vivado/2019.2/Vivado/2019.2/data/ip'.
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
 INFO: [DRC 23-27] Running DRC with 8 threads
-WARNING: [DRC PDRC-153] Gated clock check: Net pipeline_ff_new_frame/q_reg[0]_0[0] is a gated clock net sourced by a combinational pin pipeline_ff_new_frame/valid_sample[-1111111096]_i_1/O, cell pipeline_ff_new_frame/valid_sample[-1111111096]_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
-WARNING: [DRC PDRC-153] Gated clock check: Net wd_top/wc/count_flop/E[0] is a gated clock net sourced by a combinational pin wd_top/wc/count_flop/addr_reg[8]_i_2/O, cell wd_top/wc/count_flop/addr_reg[8]_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
-WARNING: [DRC PDRC-153] Gated clock check: Net wd_top/wc/count_flop/q_reg[1]_0[0] is a gated clock net sourced by a combinational pin wd_top/wc/count_flop/next_count_reg[7]_i_2/O, cell wd_top/wc/count_flop/next_count_reg[7]_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+WARNING: [DRC PDRC-153] Gated clock check: Net music_player/codec_conditioner/new_frame_state/E[0] is a gated clock net sourced by a combinational pin music_player/codec_conditioner/new_frame_state/valid_sample[-1111111096]_i_2/O, cell music_player/codec_conditioner/new_frame_state/valid_sample[-1111111096]_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+WARNING: [DRC PDRC-153] Gated clock check: Net wd_top/wc/state_flop/E[0] is a gated clock net sourced by a combinational pin wd_top/wc/state_flop/next_count_reg[7]_i_2/O, cell wd_top/wc/state_flop/next_count_reg[7]_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 WARNING: [DRC PDRC-153] Gated clock check: Net wd_top/wc/state_flop/q_reg[0]_0 is a gated clock net sourced by a combinational pin wd_top/wc/state_flop/index_reg_i_2/O, cell wd_top/wc/state_flop/index_reg_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
-WARNING: [DRC PDRC-153] Gated clock check: Net wd_top/wc/state_flop/q_reg[1]_1 is a gated clock net sourced by a combinational pin wd_top/wc/state_flop/write_en_reg_i_2/O, cell wd_top/wc/state_flop/write_en_reg_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+WARNING: [DRC PDRC-153] Gated clock check: Net wd_top/wc/state_flop/q_reg[1]_0 is a gated clock net sourced by a combinational pin wd_top/wc/state_flop/write_en_reg_i_2/O, cell wd_top/wc/state_flop/write_en_reg_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+WARNING: [DRC PDRC-153] Gated clock check: Net wd_top/wc/state_flop/q_reg[1]_1[0] is a gated clock net sourced by a combinational pin wd_top/wc/state_flop/addr_reg[8]_i_2/O, cell wd_top/wc/state_flop/addr_reg[8]_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 WARNING: [DRC ZPS7-1] PS7 block required: The PS7 cell must be used in this Zynq design in order to enable correct default configuration.
 INFO: [Vivado 12-3199] DRC finished with 0 Errors, 6 Warnings
 INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
@@ -65,7 +824,7 @@ Writing bitstream ./lab5_top.bit...
 INFO: [Vivado 12-1842] Bitgen Completed Successfully.
 INFO: [Project 1-118] WebTalk data collection is enabled (User setting is ON. Install Setting is ON.).
 INFO: [Common 17-83] Releasing license: Implementation
-22 Infos, 6 Warnings, 0 Critical Warnings and 0 Errors encountered.
+132 Infos, 106 Warnings, 0 Critical Warnings and 0 Errors encountered.
 write_bitstream completed successfully
-write_bitstream: Time (s): cpu = 00:00:11 ; elapsed = 00:00:22 . Memory (MB): peak = 2867.570 ; gain = 451.344 ; free physical = 43924 ; free virtual = 167943
-INFO: [Common 17-206] Exiting Vivado at Tue Nov 24 12:40:15 2026...
+write_bitstream: Time (s): cpu = 00:00:12 ; elapsed = 00:00:22 . Memory (MB): peak = 3279.578 ; gain = 206.797 ; free physical = 43219 ; free virtual = 153448
+INFO: [Common 17-206] Exiting Vivado at Sun Nov 29 13:13:16 2026...

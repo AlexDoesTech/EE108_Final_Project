@@ -18,63 +18,64 @@ proc create_report { reportName command } {
   }
 }
 set_param chipscope.maxJobs 1
-set_msg_config -id {Common 17-41} -limit 10000000
 create_project -in_memory -part xc7z020clg400-1
 
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
-set_property webtalk.parent_dir /home/users/ajstumpf/lab5/lab5.cache/wt [current_project]
-set_property parent.project_path /home/users/ajstumpf/lab5/lab5.xpr [current_project]
+set_property webtalk.parent_dir /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.cache/wt [current_project]
+set_property parent.project_path /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.xpr [current_project]
 set_property XPM_LIBRARIES XPM_CDC [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
 set_property board_part tul.com.tw:pynq-z2:part0:1.0 [current_project]
 set_property ip_repo_paths /home/users/ajstumpf/lab5/hdmi_tx_ip [current_project]
 update_ip_catalog
-set_property ip_output_repo /home/users/ajstumpf/lab5/lab5.cache/ip [current_project]
+set_property ip_output_repo /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 read_verilog -library xil_defaultlib {
-  /home/users/ajstumpf/lab5/src/design/adau1761_codec.v
-  /home/users/ajstumpf/lab5/src/design/beat_generator.v
-  /home/users/ajstumpf/lab5/src/design/brute_force_synchronizer.v
-  /home/users/ajstumpf/lab5/src/design/button_press_unit.v
-  /home/users/ajstumpf/lab5/src/design/codec_conditioner.v
-  /home/users/ajstumpf/lab5/src/design/debouncer.v
-  /home/users/ajstumpf/lab5/src/design/ff_lib.v
-  /home/users/ajstumpf/lab5/src/design/frequency_rom.v
-  /home/users/ajstumpf/lab5/src/design/mcu.v
-  /home/users/ajstumpf/lab5/src/design/music_player.v
-  /home/users/ajstumpf/lab5/src/design/note_player.v
-  /home/users/ajstumpf/lab5/src/design/one_pulse.v
-  /home/users/ajstumpf/lab5/src/design/ram_1w2r.v
-  /home/users/ajstumpf/lab5/src/design/sine_reader.v
-  /home/users/ajstumpf/lab5/src/design/sine_rom.v
-  /home/users/ajstumpf/lab5/src/design/song_reader.v
-  /home/users/ajstumpf/lab5/src/design/song_rom.v
-  /home/users/ajstumpf/lab5/src/design/wave_capture.v
-  /home/users/ajstumpf/lab5/src/design/wave_display.v
-  /home/users/ajstumpf/lab5/src/design/wave_display_top.v
-  /home/users/ajstumpf/lab5/src/design/lab5_top.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/adau1761_codec.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/beat_generator.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/brute_force_synchronizer.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/button_press_unit.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/codec_conditioner.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/new/combine_waves.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/debouncer.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/ff_lib.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/frequency_rom.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/mcu.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/music_player.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/note_player.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/one_pulse.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/new/player_arbiter.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/ram_1w2r.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/sine_reader.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/sine_rom.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/song_reader.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/song_rom.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/wave_capture.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/wave_display.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/wave_display_top.v
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/lab5_top.v
 }
 read_vhdl -library xil_defaultlib {
-  /home/users/ajstumpf/lab5/src/design/ADAU1761_interface.vhd
-  /home/users/ajstumpf/lab5/src/design/adau1761_configuraiton_data.vhd
-  /home/users/ajstumpf/lab5/src/design/adau1761_izedboard.vhd
-  /home/users/ajstumpf/lab5/src/design/clocking.vhd
-  /home/users/ajstumpf/lab5/src/design/i2c.vhd
-  /home/users/ajstumpf/lab5/src/design/i2s_data_interface.vhd
-  /home/users/ajstumpf/lab5/src/design/i3c2.vhd
-  /home/users/ajstumpf/lab5/src/design/video_package_800x480.vhd
-  /home/users/ajstumpf/lab5/src/design/vga_controller_800x480_60.vhd
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/ADAU1761_interface.vhd
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/adau1761_configuraiton_data.vhd
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/adau1761_izedboard.vhd
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/clocking.vhd
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/i2c.vhd
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/i2s_data_interface.vhd
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/i3c2.vhd
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/video_package_800x480.vhd
+  /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/vga_controller_800x480_60.vhd
 }
-read_ip -quiet /home/users/ajstumpf/lab5/lab5.srcs/sources_1/ip/hdmi_tx_0/hdmi_tx_0.xci
+read_ip -quiet /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/hdmi_tx_0/hdmi_tx_0.xci
 
-read_ip -quiet /home/users/ajstumpf/lab5/lab5.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci
-set_property used_in_implementation false [get_files -all /home/users/ajstumpf/lab5/lab5.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc]
-set_property used_in_implementation false [get_files -all /home/users/ajstumpf/lab5/lab5.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc]
-set_property used_in_implementation false [get_files -all /home/users/ajstumpf/lab5/lab5.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0_ooc.xdc]
+read_ip -quiet /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci
+set_property used_in_implementation false [get_files -all /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0_board.xdc]
+set_property used_in_implementation false [get_files -all /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xdc]
+set_property used_in_implementation false [get_files -all /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0_ooc.xdc]
 
 # Mark all dcp files as not used in implementation to prevent them from being
 # stitched into the results of this synthesis run. Any black boxes in the
@@ -84,8 +85,8 @@ set_property used_in_implementation false [get_files -all /home/users/ajstumpf/l
 foreach dcp [get_files -quiet -all -filter file_type=="Design\ Checkpoint"] {
   set_property used_in_implementation false $dcp
 }
-read_xdc /home/users/ajstumpf/lab5/src/lab5.xdc
-set_property used_in_implementation false [get_files /home/users/ajstumpf/lab5/src/lab5.xdc]
+read_xdc /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc
+set_property used_in_implementation false [get_files /home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc]
 
 set_param ips.enableIPCacheLiteLoad 1
 close [open __synthesis_is_running__ w]

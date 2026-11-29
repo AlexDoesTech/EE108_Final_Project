@@ -20,7 +20,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='/home/users/ajstumpf/lab5/lab5.runs/synth_1'
+HD_PWD='/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

@@ -1,4 +1,4 @@
-set_property SRC_FILE_INFO {cfile:/home/users/ajstumpf/lab5/src/lab5.xdc rfile:../../../src/lab5.xdc id:1} [current_design]
+set_property SRC_FILE_INFO {cfile:/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/constrs_1/imports/src/lab5.xdc rfile:../../../Final_Project.srcs/constrs_1/imports/src/lab5.xdc id:1} [current_design]
 set_property src_info {type:XDC file:1 line:8 export:INPUT save:INPUT read:READ} [current_design]
 set_property -dict { PACKAGE_PIN H16   IOSTANDARD LVCMOS33 } [get_ports { sysclk }]; #IO_L13P_T2_MRCC_35 Sch=sysclk
 set_property src_info {type:XDC file:1 line:18 export:INPUT save:INPUT read:READ} [current_design]
