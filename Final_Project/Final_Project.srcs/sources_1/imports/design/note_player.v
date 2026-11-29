@@ -54,15 +54,16 @@ module note_player(
         .q(state)
     );
     
-    // Load 0 instead when the note is done
-    assign next_state = (done_with_note) ? 6'b0 :
-                        (reset || load_new_note) ? duration_to_load : 
-                        state - 1;
-
-    // Doesn't rely on beat
-    assign done_with_note = (state == 6'b0);
+    // load duration only when load_new_note goes high
+    // decrement otherwise and saturate at 0
+    assign next_state = load_new_note ? duration_to_load :
+                          (state != 6'd0) ? state - 6'd1 :
+                           6'd0;
+    
+    // Signal on the final beat (one beat before to anticipate clock cycle)
+    assign done_with_note = (state == 6'b1) && beat && play_enable && ~load_new_note;
     
     // If the given note is finsihed, output 16'd0 so the combined waveform is unaffected
-    assign sample_out = (done_with_note) ? 16'd0 : sample_out0
+    assign sample_out = (state == 6'b0) ? 16'd0 : sample_out0;
 
 endmodule

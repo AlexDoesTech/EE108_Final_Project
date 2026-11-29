@@ -8,10 +8,10 @@ module player_arbiter(
     output wire [2:0] chosen_player    
 );
 
-reg [1:0] player;
+reg [2:0] player;
 
 always @(*) begin
-    case (available_players)
+    casex (available_players)
         4'b1xxx: player = 3'd0; // Schedule player
         4'b01xx: player = 3'd1; // Player 1
         4'b001x: player = 3'd2; // Player 2

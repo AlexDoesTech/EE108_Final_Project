@@ -61,12 +61,14 @@ module song_reader(
             `PAUSED:            next = play ? `RETRIEVE_NOTE : `PAUSED;
             `RETRIEVE_NOTE:     next = play ? `PLAYER_AVAILABLE : `PAUSED;
             `PLAYER_AVAILABLE:  next = !play ? `PAUSED
-                                             : player_available ? `NEW_NOTE_READY
-                                                           : `PLAYER_AVAILABLE;  
+                                             : player_available ? 
+                                             `NEW_NOTE_READY :`PLAYER_AVAILABLE;  
+                                             
             `NEW_NOTE_READY:    next = play ? `WAIT: `PAUSED;
-            `WAIT:              next = !play ? `PAUSED
-                                             : (note_done ? `INCREMENT_ADDRESS
-                                                          : `WAIT);
+            `WAIT:              next = !play ? `PAUSED :(!schedule || note_done) ?  // Increment the address only when the note is done or we're out of schedule
+                                             `INCREMENT_ADDRESS : 
+                                             `WAIT;
+                                             
             `INCREMENT_ADDRESS: next = (play && ~overflow) ? `RETRIEVE_NOTE
                                                            : `PAUSED;
             default:            next = `PAUSED;
