@@ -18,17 +18,17 @@ Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
 INFO: [Device 21-403] Loading part xc7z020clg400-1
 INFO: Launching helper process for spawning children vivado processes
-INFO: Helper process launched with PID 4031756 
+INFO: Helper process launched with PID 4080752 
 WARNING: [Synth 8-2306] macro SWIDTH redefined [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/song_reader.v:10]
 WARNING: [Synth 8-2306] macro WAIT redefined [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/wave_capture.v:16]
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1994.320 ; gain = 205.621 ; free physical = 43994 ; free virtual = 154174
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1994.320 ; gain = 205.621 ; free physical = 44455 ; free virtual = 154246
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'lab5_top' [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/lab5_top.v:1]
 	Parameter BPU_WIDTH bound to: 20 - type: integer 
 	Parameter BEAT_COUNT bound to: 1000 - type: integer 
-INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/synth_1/.Xil/Vivado-4030633-iron-14/realtime/clk_wiz_0_stub.v:5]
-INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (1#1) [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/synth_1/.Xil/Vivado-4030633-iron-14/realtime/clk_wiz_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/synth_1/.Xil/Vivado-4079405-iron-14/realtime/clk_wiz_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (1#1) [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/synth_1/.Xil/Vivado-4079405-iron-14/realtime/clk_wiz_0_stub.v:5]
 INFO: [Synth 8-6157] synthesizing module 'button_press_unit' [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/button_press_unit.v:6]
 	Parameter WIDTH bound to: 20 - type: integer 
 INFO: [Synth 8-6157] synthesizing module 'brute_force_synchronizer' [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/brute_force_synchronizer.v:6]
@@ -222,8 +222,8 @@ INFO: [Synth 8-6157] synthesizing module 'dffr__parameterized7' [/home/users/ajs
 INFO: [Synth 8-6155] done synthesizing module 'dffr__parameterized7' (31#1) [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/ff_lib.v:16]
 INFO: [Synth 8-6155] done synthesizing module 'wave_display' (32#1) [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/wave_display.v:1]
 INFO: [Synth 8-6155] done synthesizing module 'wave_display_top' (33#1) [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/wave_display_top.v:1]
-INFO: [Synth 8-6157] synthesizing module 'hdmi_tx_0' [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/synth_1/.Xil/Vivado-4030633-iron-14/realtime/hdmi_tx_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'hdmi_tx_0' (34#1) [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/synth_1/.Xil/Vivado-4030633-iron-14/realtime/hdmi_tx_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'hdmi_tx_0' [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/synth_1/.Xil/Vivado-4079405-iron-14/realtime/hdmi_tx_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'hdmi_tx_0' (34#1) [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/synth_1/.Xil/Vivado-4079405-iron-14/realtime/hdmi_tx_0_stub.v:6]
 INFO: [Synth 8-6155] done synthesizing module 'lab5_top' (35#1) [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/lab5_top.v:1]
 WARNING: [Synth 8-3331] design wave_display has unconnected port x[0]
 WARNING: [Synth 8-3331] design wave_display has unconnected port y[0]
@@ -233,7 +233,7 @@ WARNING: [Synth 8-3331] design combine_waves has unconnected port reset
 WARNING: [Synth 8-3331] design combine_waves has unconnected port new_sample
 WARNING: [Synth 8-3331] design combine_waves has unconnected port note_done
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 2042.195 ; gain = 253.496 ; free physical = 44019 ; free virtual = 154203
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 2042.195 ; gain = 253.496 ; free physical = 44399 ; free virtual = 154193
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -246,12 +246,12 @@ Report Check Netlist:
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 2057.039 ; gain = 268.340 ; free physical = 43939 ; free virtual = 154126
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 2057.039 ; gain = 268.340 ; free physical = 44355 ; free virtual = 154152
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 2057.039 ; gain = 268.340 ; free physical = 43939 ; free virtual = 154126
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 2057.039 ; gain = 268.340 ; free physical = 44355 ; free virtual = 154152
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2068.945 ; gain = 0.000 ; free physical = 43944 ; free virtual = 154131
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2068.945 ; gain = 0.000 ; free physical = 44365 ; free virtual = 154163
 INFO: [Netlist 29-17] Analyzing 2 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
@@ -470,21 +470,21 @@ Resolution: To avoid this warning, move constraints listed in [.Xil/lab5_top_pro
 INFO: [Timing 38-2] Deriving generated clocks
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2228.758 ; gain = 0.000 ; free physical = 43922 ; free virtual = 154109
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2228.758 ; gain = 0.000 ; free physical = 44357 ; free virtual = 154155
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 1 instances were transformed.
   IOBUF => IOBUF (IBUF, OBUFT): 1 instance 
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2228.758 ; gain = 0.000 ; free physical = 43923 ; free virtual = 154111
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2228.758 ; gain = 0.000 ; free physical = 44357 ; free virtual = 154154
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:16 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44036 ; free virtual = 154227
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:16 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44431 ; free virtual = 154232
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z020clg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:16 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44036 ; free virtual = 154227
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:16 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44431 ; free virtual = 154232
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -510,7 +510,7 @@ Applied set_property CLOCK_BUFFER_TYPE = NONE for sysclk. (constraint file  /hom
 Applied set_property DONT_TOUCH = true for U3. (constraint file  auto generated constraint, line ).
 Applied set_property DONT_TOUCH = true for U2. (constraint file  auto generated constraint, line ).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:16 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44036 ; free virtual = 154226
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:16 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44431 ; free virtual = 154232
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-4471] merging register 'debug_scl_reg' into 'i2c_scl_reg' [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/i3c2.vhd:129]
 WARNING: [Synth 8-327] inferring latch for variable 'valid_sample' [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/codec_conditioner.v:55]
@@ -521,7 +521,7 @@ WARNING: [Synth 8-327] inferring latch for variable 'index_reg' [/home/users/ajs
 WARNING: [Synth 8-327] inferring latch for variable 'next_count_reg' [/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.srcs/sources_1/imports/design/wave_capture.v:49]
 INFO: [Synth 8-6430] The Block RAM "ram_1w2r:/RAM_reg" may get memory collision error if read and write address collide. Use attribute (* rw_addr_collision= "yes" *) to avoid collision 
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:17 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44024 ; free virtual = 154219
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:18 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44438 ; free virtual = 154244
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-223] decloning instance 'music_player/pipeline_ff_gen_next_sample_1' (dffr__parameterized1) to 'music_player/pipeline_ff_gen_next_sample_2'
 INFO: [Synth 8-223] decloning instance 'music_player/pipeline_ff_gen_next_sample_1' (dffr__parameterized1) to 'music_player/pipeline_ff_gen_next_sample_3'
@@ -1027,7 +1027,7 @@ INFO: [Synth 8-3333] propagating constant 0 across sequential element (\adau1761
 INFO: [Synth 8-3886] merging instance 'adau1761_codec/i2c_interface/Inst_i2s_data_interface/sr_out_reg[46]' (FDE) to 'adau1761_codec/i2c_interface/Inst_i2s_data_interface/sr_out_reg[47]'
 INFO: [Synth 8-3333] propagating constant 0 across sequential element (\adau1761_codec/i2c_interface/Inst_i2s_data_interface/sr_out_reg[47] )
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:26 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44029 ; free virtual = 154228
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:27 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44514 ; free virtual = 154324
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
@@ -1068,7 +1068,7 @@ Report RTL Partitions:
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:26 ; elapsed = 00:00:35 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 43976 ; free virtual = 154176
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:00:36 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44317 ; free virtual = 154127
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
@@ -1094,7 +1094,7 @@ INFO: [Synth 8-139] cannot merge instances \adau1761_codec/i2c_interface/Inst_i2
 INFO: [Synth 8-139] cannot merge instances \adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/pcnext_reg[7]  and \adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/pcnext_reg_rep[7]  because of non-equivalent assertions
 INFO: [Synth 8-139] cannot merge instances \adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/pcnext_reg[8]  and \adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/pcnext_reg_rep[8]  because of non-equivalent assertions
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:29 ; elapsed = 00:00:38 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 43903 ; free virtual = 154103
+Finished Timing Optimization : Time (s): cpu = 00:00:30 ; elapsed = 00:00:40 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44276 ; free virtual = 154086
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
@@ -1165,7 +1165,7 @@ INFO: [Synth 8-7053] The timing for the instance music_player/note_player1/sine_
 INFO: [Synth 8-7053] The timing for the instance adau1761_codec/i2c_interface/Inst_i2c/Inst_adau1761_configuraiton_data/data_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
 INFO: [Synth 8-7053] The timing for the instance wd_top/sample_ram/RAM_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:30 ; elapsed = 00:00:39 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 43907 ; free virtual = 154107
+Finished Technology Mapping : Time (s): cpu = 00:00:31 ; elapsed = 00:00:40 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44282 ; free virtual = 154092
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -1189,13 +1189,13 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:32 ; elapsed = 00:00:42 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 43934 ; free virtual = 154134
+Finished IO Insertion : Time (s): cpu = 00:00:34 ; elapsed = 00:00:43 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44225 ; free virtual = 154035
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:32 ; elapsed = 00:00:42 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 43934 ; free virtual = 154134
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:34 ; elapsed = 00:00:43 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44225 ; free virtual = 154035
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -1214,25 +1214,25 @@ Report Check Netlist:
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:33 ; elapsed = 00:00:42 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 43934 ; free virtual = 154134
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:34 ; elapsed = 00:00:43 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44225 ; free virtual = 154035
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:33 ; elapsed = 00:00:42 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 43934 ; free virtual = 154134
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:34 ; elapsed = 00:00:43 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44225 ; free virtual = 154035
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:33 ; elapsed = 00:00:42 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 43934 ; free virtual = 154134
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:34 ; elapsed = 00:00:43 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44225 ; free virtual = 154035
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:33 ; elapsed = 00:00:42 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 43934 ; free virtual = 154134
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:34 ; elapsed = 00:00:43 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44225 ; free virtual = 154035
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
@@ -1269,31 +1269,30 @@ Report Cell Usage:
 |3     |BUFG       |     2|
 |4     |CARRY4     |    54|
 |5     |LUT1       |    73|
-|6     |LUT2       |   165|
-|7     |LUT3       |    63|
-|8     |LUT4       |   184|
-|9     |LUT5       |    77|
-|10    |LUT6       |   282|
+|6     |LUT2       |   193|
+|7     |LUT3       |    68|
+|8     |LUT4       |   183|
+|9     |LUT5       |    76|
+|10    |LUT6       |   321|
 |11    |MMCME2_ADV |     1|
-|12    |MUXF7      |    14|
-|13    |MUXF8      |     1|
-|14    |RAMB18E1_1 |     2|
-|15    |RAMB18E1_2 |     1|
-|16    |RAMB18E1_3 |     1|
-|17    |RAMB18E1_5 |     3|
-|18    |SRL16E     |     1|
-|19    |FDRE       |   439|
-|20    |LD         |    43|
-|21    |IBUF       |     5|
-|22    |IOBUF      |     1|
-|23    |OBUF       |    15|
+|12    |MUXF7      |     8|
+|13    |RAMB18E1_1 |     2|
+|14    |RAMB18E1_2 |     1|
+|15    |RAMB18E1_3 |     1|
+|16    |RAMB18E1_5 |     3|
+|17    |SRL16E     |     1|
+|18    |FDRE       |   439|
+|19    |LD         |    43|
+|20    |IBUF       |     5|
+|21    |IOBUF      |     1|
+|22    |OBUF       |    15|
 +------+-----------+------+
 
 Report Instance Areas: 
 +------+-----------------------------------------+----------------------------+------+
 |      |Instance                                 |Module                      |Cells |
 +------+-----------------------------------------+----------------------------+------+
-|1     |top                                      |                            |  1439|
+|1     |top                                      |                            |  1502|
 |2     |  adau1761_codec                         |adau1761_codec              |   286|
 |3     |    codec_clock_gen                      |clocking                    |     3|
 |4     |    i2c_interface                        |adau1761_izedboard          |   251|
@@ -1303,46 +1302,46 @@ Report Instance Areas:
 |8     |      Inst_i2s_data_interface            |i2s_data_interface          |    25|
 |9     |      i_ADAU1761_interface               |ADAU1761_interface          |     2|
 |10    |    pipeline_ff_l                        |dffr__parameterized6        |    16|
-|11    |  music_player                           |music_player                |   799|
+|11    |  music_player                           |music_player                |   863|
 |12    |    beat_generator                       |beat_generator              |    28|
 |13    |      counter                            |dffre__parameterized3       |    28|
 |14    |    codec_conditioner                    |codec_conditioner           |    18|
 |15    |      new_frame_state                    |dffre__parameterized4       |     2|
 |16    |    is_note_player_1_open                |dffre__parameterized0       |     2|
 |17    |    is_note_player_2_open                |dffre__parameterized0_16    |     2|
-|18    |    is_note_player_3_open                |dffre__parameterized0_17    |     3|
-|19    |    is_schedule_player_open              |dffre__parameterized0_18    |     2|
-|20    |    mcu                                  |mcu                         |    20|
-|21    |      playing_reg                        |dffr__parameterized2_37     |     3|
-|22    |      song_reg                           |dffre                       |    17|
-|23    |    note_player1                         |note_player                 |   110|
+|18    |    is_note_player_3_open                |dffre__parameterized0_17    |     2|
+|19    |    is_schedule_player_open              |dffre__parameterized0_18    |     3|
+|20    |    mcu                                  |mcu                         |    23|
+|21    |      playing_reg                        |dffr__parameterized2_37     |     2|
+|22    |      song_reg                           |dffre                       |    21|
+|23    |    note_player1                         |note_player                 |   111|
 |24    |      freq_reg                           |dffre__parameterized1_32    |    25|
 |25    |      sine_read                          |sine_reader_33              |    70|
 |26    |        sineRom                          |sine_rom_35                 |    37|
 |27    |        state_reg                        |dffre__parameterized2_36    |    33|
-|28    |      state_reg                          |dffre__parameterized1_34    |    15|
-|29    |    note_player2                         |note_player_19              |   146|
+|28    |      state_reg                          |dffre__parameterized1_34    |    16|
+|29    |    note_player2                         |note_player_19              |   147|
 |30    |      freq_reg                           |dffre__parameterized1_28    |    25|
 |31    |      sine_read                          |sine_reader_29              |   106|
 |32    |        sineRom                          |sine_rom                    |    73|
 |33    |        state_reg                        |dffre__parameterized2_31    |    33|
-|34    |      state_reg                          |dffre__parameterized1_30    |    15|
-|35    |    note_player3                         |note_player_20              |    73|
+|34    |      state_reg                          |dffre__parameterized1_30    |    16|
+|35    |    note_player3                         |note_player_20              |    74|
 |36    |      freq_reg                           |dffre__parameterized1_26    |    25|
 |37    |      sine_read                          |sine_reader                 |    33|
 |38    |        state_reg                        |dffre__parameterized2       |    33|
-|39    |      state_reg                          |dffre__parameterized1_27    |    15|
+|39    |      state_reg                          |dffre__parameterized1_27    |    16|
 |40    |    pipeline_ff_gen_next_sample_1        |dffr__parameterized1_21     |     1|
 |41    |    pipeline_ff_note_sample_1            |dffr__parameterized5        |    23|
 |42    |    pipeline_ff_note_sample_2            |dffr__parameterized5_22     |    43|
 |43    |    pipeline_ff_note_sample_3            |dffr__parameterized5_23     |    16|
 |44    |    pipeline_ff_sample_out               |dffr__parameterized5_24     |    16|
-|45    |    schedule_note_player                 |note_player_25              |    15|
-|46    |      state_reg                          |dffre__parameterized1       |    15|
-|47    |    song_reader                          |song_reader                 |   261|
+|45    |    schedule_note_player                 |note_player_25              |    17|
+|46    |      state_reg                          |dffre__parameterized1       |    17|
+|47    |    song_reader                          |song_reader                 |   317|
 |48    |      fsm                                |dffr__parameterized4        |    15|
-|49    |      note_counter                       |dffr__parameterized3        |   217|
-|50    |      rom                                |song_rom                    |    29|
+|49    |      note_counter                       |dffr__parameterized3        |   280|
+|50    |      rom                                |song_rom                    |    22|
 |51    |    wave_adder                           |combine_waves               |    20|
 |52    |  next_button_press_unit                 |button_press_unit           |    45|
 |53    |    debounce                             |debouncer_7                 |    41|
@@ -1366,32 +1365,32 @@ Report Instance Areas:
 |71    |      ff2                                |dff_3                       |     1|
 |72    |      ff3                                |dff_4                       |     1|
 |73    |  sample_reg                             |dff__parameterized0         |    17|
-|74    |  vga_control                            |vga_controller_800x480_60   |    87|
+|74    |  vga_control                            |vga_controller_800x480_60   |    86|
 |75    |  wd_top                                 |wave_display_top            |   126|
 |76    |    sample_ram                           |ram_1w2r                    |     8|
 |77    |    wc                                   |wave_capture                |    81|
-|78    |      count_flop                         |dffre__parameterized6_1     |    21|
+|78    |      count_flop                         |dffre__parameterized6_1     |    24|
 |79    |      prev_sample_flop                   |dffre__parameterized5       |     1|
 |80    |      read_index_flop                    |dffr__parameterized2        |     3|
 |81    |      sample_flop                        |dffre__parameterized5_2     |    20|
-|82    |      state_flop                         |dffr__parameterized0        |     9|
+|82    |      state_flop                         |dffr__parameterized0        |     6|
 |83    |    wd                                   |wave_display                |    37|
 |84    |      addr_flop                          |dffr__parameterized7        |    12|
 |85    |      prev_addr_flop                     |dffre__parameterized6       |    20|
 +------+-----------------------------------------+----------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:33 ; elapsed = 00:00:42 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 43934 ; free virtual = 154134
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:34 ; elapsed = 00:00:43 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44225 ; free virtual = 154035
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 10 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:30 ; elapsed = 00:00:39 . Memory (MB): peak = 2228.758 ; gain = 268.340 ; free physical = 43975 ; free virtual = 154175
-Synthesis Optimization Complete : Time (s): cpu = 00:00:33 ; elapsed = 00:00:42 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 43975 ; free virtual = 154175
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:32 ; elapsed = 00:00:40 . Memory (MB): peak = 2228.758 ; gain = 268.340 ; free physical = 44270 ; free virtual = 154080
+Synthesis Optimization Complete : Time (s): cpu = 00:00:34 ; elapsed = 00:00:43 . Memory (MB): peak = 2228.758 ; gain = 440.059 ; free physical = 44271 ; free virtual = 154081
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2228.758 ; gain = 0.000 ; free physical = 44049 ; free virtual = 154249
-INFO: [Netlist 29-17] Analyzing 121 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2228.758 ; gain = 0.000 ; free physical = 44349 ; free virtual = 154159
+INFO: [Netlist 29-17] Analyzing 114 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2252.773 ; gain = 0.000 ; free physical = 44103 ; free virtual = 154303
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2248.734 ; gain = 0.000 ; free physical = 44291 ; free virtual = 154101
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 44 instances were transformed.
   IOBUF => IOBUF (IBUF, OBUFT): 1 instance 
@@ -1400,10 +1399,10 @@ INFO: [Project 1-111] Unisim Transformation Summary:
 INFO: [Common 17-83] Releasing license: Synthesis
 344 Infos, 123 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:40 ; elapsed = 00:01:00 . Memory (MB): peak = 2252.773 ; gain = 718.762 ; free physical = 44188 ; free virtual = 154387
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2252.773 ; gain = 0.000 ; free physical = 44184 ; free virtual = 154383
+synth_design: Time (s): cpu = 00:00:41 ; elapsed = 00:01:01 . Memory (MB): peak = 2248.734 ; gain = 714.723 ; free physical = 44390 ; free virtual = 154200
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2248.734 ; gain = 0.000 ; free physical = 44391 ; free virtual = 154201
 WARNING: [Constraints 18-5210] No constraints selected for write.
 Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
 INFO: [Common 17-1381] The checkpoint '/home/users/ajstumpf/Final_Project_Github_Repo/Final_Project/Final_Project.runs/synth_1/lab5_top.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file lab5_top_utilization_synth.rpt -pb lab5_top_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Sun Nov 29 13:11:17 2026...
+INFO: [Common 17-206] Exiting Vivado at Sun Nov 29 13:28:58 2026...

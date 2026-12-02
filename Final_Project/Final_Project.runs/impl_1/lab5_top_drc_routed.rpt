@@ -1,7 +1,7 @@
 Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2019.2 (lin64) Build 2708876 Wed Nov  6 21:39:14 MST 2019
-| Date         : Sun Nov 29 13:12:50 2026
+| Date         : Sun Nov 29 13:30:33 2026
 | Host         : iron-14 running 64-bit Rocky Linux release 8.10 (Green Obsidian)
 | Command      : report_drc -file lab5_top_drc_routed.rpt -pb lab5_top_drc_routed.pb -rpx lab5_top_drc_routed.rpx
 | Design       : lab5_top
@@ -41,22 +41,22 @@ Related violations: <none>
 
 PDRC-153#2 Warning
 Gated clock check  
-Net wd_top/wc/state_flop/E[0] is a gated clock net sourced by a combinational pin wd_top/wc/state_flop/next_count_reg[7]_i_2/O, cell wd_top/wc/state_flop/next_count_reg[7]_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net wd_top/wc/count_flop/E[0] is a gated clock net sourced by a combinational pin wd_top/wc/count_flop/next_count_reg[7]_i_2/O, cell wd_top/wc/count_flop/next_count_reg[7]_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#3 Warning
 Gated clock check  
-Net wd_top/wc/state_flop/q_reg[0]_0 is a gated clock net sourced by a combinational pin wd_top/wc/state_flop/index_reg_i_2/O, cell wd_top/wc/state_flop/index_reg_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net wd_top/wc/count_flop/q_reg[1]_1[0] is a gated clock net sourced by a combinational pin wd_top/wc/count_flop/addr_reg[8]_i_2/O, cell wd_top/wc/count_flop/addr_reg[8]_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#4 Warning
 Gated clock check  
-Net wd_top/wc/state_flop/q_reg[1]_0 is a gated clock net sourced by a combinational pin wd_top/wc/state_flop/write_en_reg_i_2/O, cell wd_top/wc/state_flop/write_en_reg_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net wd_top/wc/state_flop/q_reg[0]_0 is a gated clock net sourced by a combinational pin wd_top/wc/state_flop/index_reg_i_2/O, cell wd_top/wc/state_flop/index_reg_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#5 Warning
 Gated clock check  
-Net wd_top/wc/state_flop/q_reg[1]_1[0] is a gated clock net sourced by a combinational pin wd_top/wc/state_flop/addr_reg[8]_i_2/O, cell wd_top/wc/state_flop/addr_reg[8]_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net wd_top/wc/state_flop/q_reg[1]_0 is a gated clock net sourced by a combinational pin wd_top/wc/state_flop/write_en_reg_i_2/O, cell wd_top/wc/state_flop/write_en_reg_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 ZPS7-1#1 Warning

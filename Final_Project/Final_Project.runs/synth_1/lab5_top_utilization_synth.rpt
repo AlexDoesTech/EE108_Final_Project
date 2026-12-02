@@ -1,7 +1,7 @@
 Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2019.2 (lin64) Build 2708876 Wed Nov  6 21:39:14 MST 2019
-| Date         : Sun Nov 29 13:11:17 2026
+| Date         : Sun Nov 29 13:28:58 2026
 | Host         : iron-14 running 64-bit Rocky Linux release 8.10 (Green Obsidian)
 | Command      : report_utilization -file lab5_top_utilization_synth.rpt -pb lab5_top_utilization_synth.pb
 | Design       : lab5_top
@@ -30,16 +30,16 @@ Table of Contents
 +----------------------------+------+-------+-----------+-------+
 |          Site Type         | Used | Fixed | Available | Util% |
 +----------------------------+------+-------+-----------+-------+
-| Slice LUTs*                |  718 |     0 |     53200 |  1.35 |
-|   LUT as Logic             |  717 |     0 |     53200 |  1.35 |
+| Slice LUTs*                |  772 |     0 |     53200 |  1.45 |
+|   LUT as Logic             |  771 |     0 |     53200 |  1.45 |
 |   LUT as Memory            |    1 |     0 |     17400 | <0.01 |
 |     LUT as Distributed RAM |    0 |     0 |           |       |
 |     LUT as Shift Register  |    1 |     0 |           |       |
 | Slice Registers            |  482 |     0 |    106400 |  0.45 |
 |   Register as Flip Flop    |  439 |     0 |    106400 |  0.41 |
 |   Register as Latch        |   43 |     0 |    106400 |  0.04 |
-| F7 Muxes                   |   14 |     0 |     26600 |  0.05 |
-| F8 Muxes                   |    1 |     0 |     13300 | <0.01 |
+| F7 Muxes                   |    8 |     0 |     26600 |  0.03 |
+| F8 Muxes                   |    0 |     0 |     13300 |  0.00 |
 +----------------------------+------+-------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
 
@@ -150,22 +150,21 @@ Table of Contents
 |  Ref Name  | Used | Functional Category |
 +------------+------+---------------------+
 | FDRE       |  439 |        Flop & Latch |
-| LUT6       |  282 |                 LUT |
-| LUT4       |  184 |                 LUT |
-| LUT2       |  165 |                 LUT |
-| LUT5       |   77 |                 LUT |
+| LUT6       |  321 |                 LUT |
+| LUT2       |  193 |                 LUT |
+| LUT4       |  183 |                 LUT |
+| LUT5       |   76 |                 LUT |
 | LUT1       |   73 |                 LUT |
-| LUT3       |   63 |                 LUT |
+| LUT3       |   68 |                 LUT |
 | CARRY4     |   54 |          CarryLogic |
 | LDCE       |   43 |        Flop & Latch |
 | OBUF       |   15 |                  IO |
-| MUXF7      |   14 |               MuxFx |
+| MUXF7      |    8 |               MuxFx |
 | RAMB18E1   |    7 |        Block Memory |
 | IBUF       |    6 |                  IO |
 | BUFG       |    2 |               Clock |
 | SRL16E     |    1 |  Distributed Memory |
 | OBUFT      |    1 |                  IO |
-| MUXF8      |    1 |               MuxFx |
 | MMCME2_ADV |    1 |               Clock |
 +------------+------+---------------------+
 

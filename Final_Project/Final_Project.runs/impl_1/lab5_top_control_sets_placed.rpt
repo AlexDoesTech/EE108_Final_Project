@@ -1,7 +1,7 @@
 Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2019.2 (lin64) Build 2708876 Wed Nov  6 21:39:14 MST 2019
-| Date         : Sun Nov 29 13:12:28 2026
+| Date         : Sun Nov 29 13:30:11 2026
 | Host         : iron-14 running 64-bit Rocky Linux release 8.10 (Green Obsidian)
 | Command      : report_control_sets -verbose -file lab5_top_control_sets_placed.rpt
 | Design       : lab5_top
@@ -58,12 +58,12 @@ Table of Contents
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
-| No           | No                    | No                     |             180 |           71 |
-| No           | No                    | Yes                    |              44 |           18 |
-| No           | Yes                   | No                     |             175 |           54 |
+| No           | No                    | No                     |             180 |           73 |
+| No           | No                    | Yes                    |              44 |           20 |
+| No           | Yes                   | No                     |             175 |           52 |
 | Yes          | No                    | No                     |              81 |           32 |
 | Yes          | No                    | Yes                    |               0 |            0 |
-| Yes          | Yes                   | No                     |             144 |           42 |
+| Yes          | Yes                   | No                     |             144 |           44 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
 
@@ -78,34 +78,34 @@ Table of Contents
 |  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/i2c_sda_t_i_1_n_0        |                                                     |                1 |              1 |
 |  wd_top/wc/state_flop/q_reg[1]_0                     |                                                                          |                                                     |                1 |              1 |
 |  U2/inst/clk_out2                                    |                                                                          | U3/inst/rst_in                                      |                1 |              2 |
-|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/state[3]_i_1_n_0         |                                                     |                2 |              4 |
-|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/i2c_bits_left0           |                                                     |                1 |              4 |
-|  U2/inst/clk_out1                                    | music_player/beat_generator/counter/q_reg[0]_2[0]                        | btn_IBUF[2]                                         |                3 |              6 |
+|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/i2c_bits_left0           |                                                     |                2 |              4 |
+|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/state[3]_i_1_n_0         |                                                     |                1 |              4 |
 |  U2/inst/clk_out1                                    | music_player/beat_generator/counter/E[0]                                 | btn_IBUF[2]                                         |                3 |              6 |
-|  U2/inst/clk_out1                                    | music_player/beat_generator/counter/q_reg[0]_1[0]                        | btn_IBUF[2]                                         |                2 |              6 |
+|  U2/inst/clk_out1                                    | music_player/beat_generator/counter/q_reg[0]_1[0]                        | btn_IBUF[2]                                         |                3 |              6 |
+|  U2/inst/clk_out1                                    | music_player/beat_generator/counter/q_reg[0]_2[0]                        | btn_IBUF[2]                                         |                3 |              6 |
 |  U2/inst/clk_out1                                    | music_player/beat_generator/counter/q_reg[0]_3[0]                        | btn_IBUF[2]                                         |                3 |              6 |
-|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[7]_i_1_n_0      |                                                     |                5 |              8 |
-|  wd_top/wc/state_flop/E[0]                           |                                                                          |                                                     |                2 |              8 |
+|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/bitcount[7]_i_1_n_0      |                                                     |                4 |              8 |
+|  wd_top/wc/count_flop/E[0]                           |                                                                          |                                                     |                2 |              8 |
 |  U2/inst/clk_out1                                    | wd_top/wd/en0                                                            | btn_IBUF[2]                                         |                3 |              8 |
-|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/i2c_data[8]_i_1_n_0      |                                                     |                4 |              9 |
-|  adau1761_codec/codec_clock_gen/CLK_48               |                                                                          |                                                     |                8 |             10 |
-|  U2/inst/clk_out1                                    |                                                                          | music_player/song_reader/note_counter/SR[0]         |                7 |             10 |
+|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/i2c_data[8]_i_1_n_0      |                                                     |                5 |              9 |
 |  U2/inst/clk_out1                                    | pipeline_ff_new_frame/q_reg[0]_0[0]                                      | music_player/beat_generator/counter/q[9]_i_1__2_n_0 |                3 |             10 |
-|  U2/inst/clk_out2                                    | vga_control/eqOp                                                         | vga_control/vcounter[10]_i_1_n_0                    |                3 |             11 |
+|  U2/inst/clk_out1                                    |                                                                          | music_player/song_reader/note_counter/SR[0]         |                3 |             10 |
+|  adau1761_codec/codec_clock_gen/CLK_48               |                                                                          |                                                     |                8 |             10 |
 |  U2/inst/clk_out2                                    |                                                                          | vga_control/hcounter[10]_i_1_n_0                    |                4 |             11 |
-|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/delay[15]_i_1_n_0        |                                                     |                8 |             16 |
-|  music_player/codec_conditioner/new_frame_state/E[0] |                                                                          |                                                     |                5 |             16 |
-|  wd_top/wc/state_flop/q_reg[1]_1[0]                  |                                                                          |                                                     |                6 |             17 |
+|  U2/inst/clk_out2                                    | vga_control/eqOp                                                         | vga_control/vcounter[10]_i_1_n_0                    |                3 |             11 |
+|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/delay[15]_i_1_n_0        |                                                     |                6 |             16 |
+|  music_player/codec_conditioner/new_frame_state/E[0] |                                                                          |                                                     |                4 |             16 |
+|  wd_top/wc/count_flop/q_reg[1]_1[0]                  |                                                                          |                                                     |                5 |             17 |
 |  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2s_data_interface/i2s_lr_last_i_1_n_0 |                                                     |                4 |             18 |
+|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/pcnext[9]_i_1_n_0        |                                                     |                8 |             20 |
 |  U2/inst/clk_out1                                    |                                                                          | play_button_press_unit/debounce/state/q_reg[0]_0    |                5 |             20 |
 |  U2/inst/clk_out1                                    |                                                                          | next_button_press_unit/debounce/state/q_reg[0]_0    |                5 |             20 |
-|  adau1761_codec/codec_clock_gen/CLK_48               | adau1761_codec/i2c_interface/Inst_i2c/Inst_i3c2/pcnext[9]_i_1_n_0        |                                                     |                6 |             20 |
-|  U2/inst/clk_out1                                    | music_player/pipeline_ff_gen_next_sample_1/E[0]                          | btn_IBUF[2]                                         |                4 |             25 |
-|  U2/inst/clk_out1                                    |                                                                          |                                                     |               18 |             39 |
-|  U2/inst/clk_out2                                    |                                                                          | U3/inst/rst_q2                                      |               17 |             42 |
+|  U2/inst/clk_out1                                    | music_player/pipeline_ff_gen_next_sample_1/E[0]                          | btn_IBUF[2]                                         |                5 |             25 |
+|  U2/inst/clk_out1                                    |                                                                          |                                                     |               24 |             39 |
+|  U2/inst/clk_out2                                    |                                                                          | U3/inst/rst_q2                                      |               19 |             42 |
 |  U2/inst/clk_out1                                    | music_player/mcu/playing_reg/generate_next0                              | btn_IBUF[2]                                         |               18 |             66 |
-|  U2/inst/clk_out1                                    |                                                                          | btn_IBUF[2]                                         |               33 |            114 |
-|  U2/inst/clk_out2                                    |                                                                          |                                                     |               33 |            116 |
+|  U2/inst/clk_out1                                    |                                                                          | btn_IBUF[2]                                         |               35 |            114 |
+|  U2/inst/clk_out2                                    |                                                                          |                                                     |               31 |            116 |
 +------------------------------------------------------+--------------------------------------------------------------------------+-----------------------------------------------------+------------------+----------------+
 
 
